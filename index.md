@@ -49,4 +49,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab is 7 because ı like doing stacks.
+## 💡 My favorite lab is 7 because I like doing stacks.
